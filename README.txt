@@ -1,1 +1,0 @@
-Upload index.html, style.css and script.js to your GitHub repository. In Settings > Pages, choose main branch and root folder. Three.js is loaded from CDN.
