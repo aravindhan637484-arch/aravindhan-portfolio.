@@ -1,0 +1,1 @@
+Portfolio V2. Upload these 3 files (index.html, style.css, script.js) to your GitHub Pages repository. No build step required.
